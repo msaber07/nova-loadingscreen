@@ -14,7 +14,7 @@ A modern, lightweight loading screen shown while players connect. Features:
 - **Social links** — click to copy to clipboard with a toast (Discord, website, Instagram, etc.).
 - **Rotating tips / rules** — bottom center.
 - **Announcement / changelog panel** — bottom right.
-- **Live player count** — optional, via the cfx.re server API.
+- **Live player count** — optional, fetched directly from the server via handover data (enabled when `cfxId` is set).
 - **Real load progress** — bar + status text driven by FiveM load events.
 - **Language** — built-in UI strings in TR or EN (and you can add your own).
 
@@ -38,7 +38,7 @@ Everything is edited in one file. Key options:
 | `images` / `slideInterval` | Slideshow photos and change interval (ms). |
 | `socials` | Bottom-left links. `copy` (or `url`/`label`) is copied on click. |
 | `showProgress` | Show/hide the bottom loading bar. |
-| `cfxId` | Your `cfx.re/join/XXXXXX` code for the live player counter. Empty = hidden. |
+| `cfxId` | Set any value (e.g. 'show') to display the live player counter. Empty = hidden. |
 | `video.enabled` / `video.file` | Use an `.mp4` background instead of the slideshow. |
 | `music.enabled` / `music.files` / `music.volume` | Background music playlist + default volume (0.0–1.0). |
 | `music.titles` | Optional display names for the player widget (same order as `files`). If omitted, the file name is used. |
@@ -65,7 +65,7 @@ Oyuncular bağlanırken görünen modern, hafif bir loading ekranı. Özellikler
 - **Sosyal linkler** — tıklayınca panoya kopyalar ve bildirim gösterir (Discord, site, Instagram vb.).
 - **Dönen ipuçları / kurallar** — alt orta.
 - **Duyuru / changelog paneli** — sağ alt.
-- **Canlı oyuncu sayısı** — opsiyonel, cfx.re sunucu API'si ile.
+- **Canlı oyuncu sayısı** — opsiyonel, handover verisi ile doğrudan oyun sunucusundan çekilir (`cfxId` aktifken).
 - **Gerçek yükleme ilerlemesi** — FiveM olaylarına bağlı çubuk + durum metni.
 - **Dil** — hazır arayüz metinleri TR veya EN (kendi dilini de ekleyebilirsin).
 
@@ -89,7 +89,7 @@ Her şey tek dosyadan düzenlenir. Önemli ayarlar:
 | `images` / `slideInterval` | Slideshow fotoğrafları ve değişim süresi (ms). |
 | `socials` | Sol alt linkler. Tıklayınca `copy` (yoksa `url`/`label`) kopyalanır. |
 | `showProgress` | Alttaki yükleme çubuğunu göster/gizle. |
-| `cfxId` | Canlı oyuncu sayacı için `cfx.re/join/XXXXXX` kodun. Boş = gizli. |
+| `cfxId` | Canlı oyuncu sayacını göstermek için herhangi bir değer girin (örn. 'aktif'). Boş = gizli. |
 | `video.enabled` / `video.file` | Slideshow yerine `.mp4` arkaplan kullan. |
 | `music.enabled` / `music.files` / `music.volume` | Müzik playlist + varsayılan ses (0.0–1.0). |
 | `music.titles` | Oynatıcı widget'ı için opsiyonel parça adları (`files` ile aynı sıra). Boşsa dosya adı kullanılır. |
