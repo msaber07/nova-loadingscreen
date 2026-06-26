@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nova Loading</title>
+<link rel="stylesheet" href="style.css?v=5" />
+</head>
+<body>
+  <video id="bgvid" muted loop playsinline autoplay preload="auto"></video>
+  <div id="bg"></div>
+  <div class="vignette"></div>
+  <div id="toast" class="toast"></div>
+  <audio id="bgm" loop></audio>
+
+  <header class="top">
+    <div class="logo" id="logo">N</div>
+    <div class="sname" id="sname">YOUR SERVER</div>
+    <div class="audiobox" id="audiobox">
+      <button id="prevBtn" class="mctrl" title="Previous"></button>
+      <button id="muteBtn" class="mute" title="Mute / unmute"></button>
+      <button id="nextBtn" class="mctrl" title="Next"></button>
+      <span id="trackName" class="track"></span>
+      <input id="volRange" class="vol" type="range" min="0" max="100" value="35" title="Volume" />
+    </div>
+  </header>
+
+  <div id="live" class="live hide"></div>
+
+  <aside class="announce" id="announce">
+    <div class="an-title" id="anTitle">Latest Updates</div>
+    <div class="an-list" id="anList"></div>
+  </aside>
+
+  <main class="content">
+    <h1 class="title" id="title">Welcome to the City</h1>
+    <div class="lines" id="lines"></div>
+    <div class="socials" id="socials"></div>
+  </main>
+
+  <div class="tip" id="tip"><span id="tipIco"></span> <span id="tipText"></span></div>
+
+  <footer class="foot" id="foot">
+    <div class="prog-row">
+      <span class="status" id="status">Connecting...</span>
+      <span class="pct" id="pct">0%</span>
+    </div>
+    <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+  </footer>
+
+<script src="config.js?v=5"></script>
+<script src="script.js?v=5"></script>
+</body>
+</html>
