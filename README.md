@@ -4,7 +4,7 @@
 > playlist, social links, rotating tips, changelog panel, live player count, TR/EN.
 
 ---
-
+![Nova Loading Screen](preview.png)
 ## English
 
 ### What it does
