@@ -1,4 +1,3 @@
-local currentVersion = GetResourceMetadata(GetCurrentResourceName(), 'version', 0)
 local githubRepo = "msaber07/nova-loadingscreen"
 
 AddEventHandler('playerConnecting', function(name, setKickReason, deferrals)
@@ -12,6 +11,14 @@ AddEventHandler('playerConnecting', function(name, setKickReason, deferrals)
 end)
 
 Citizen.CreateThread(function()
+    -- Yerel version.json dosyasını oku
+    local localFile = LoadResourceFile(GetCurrentResourceName(), 'version.json')
+    if not localFile then return end
+    
+    local localData = json.decode(localFile)
+    if not localData or not localData.version then return end
+    local currentVersion = localData.version
+
     -- GitHub üzerindeki sürüm dosyasını sorgula
     PerformHttpRequest("https://raw.githubusercontent.com/" .. githubRepo .. "/main/version.json", function(statusCode, responseText, headers)
         if statusCode == 200 and responseText then
