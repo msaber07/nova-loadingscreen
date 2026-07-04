@@ -24,8 +24,8 @@ window.NOVA_LOADING = {
   // Background photos — slideshow (slow crossfade)
   // Put your own .jpg/.png files into images/ and list them here.
   images: [
-    'images/bg1.jpg',
-    'images/bg2.jpg',
+    'images/bg1.png',
+    'images/bg2.png',
   ],
   slideInterval: 5000,      // ms — photo change interval
 
@@ -39,10 +39,9 @@ window.NOVA_LOADING = {
 
   showProgress: true,       // bottom loading bar
 
-  // ── Live player count (cfx API) ──
-  // Your server's cfx.re join code (the XXXXXX in cfx.re/join/XXXXXX).
+  // ── Live player count ──
   // Leave empty to hide the live counter.
-  cfxId: '',
+  cfxId: 'show',
 
   // ── Video background (optional) ──
   // If enabled=true the video is used instead of the photo slideshow.
